@@ -1,0 +1,21 @@
+# Hi, I'm Temirlan Yermukhan 👋
+
+🎓 Student at **Innotech powered by Arizona State University** in Almaty, Kazakhstan
+🤖 I build Telegram bots, automation pipelines and games
+🌱 Currently learning operating system internals and Roblox game development
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?logo=telegram&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?logo=anthropic&logoColor=white)
+![Roblox Studio](https://img.shields.io/badge/Roblox_Studio-000000?logo=roblox&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+## 🚀 Projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🎓 [**Canvas Buddy**](https://github.com/ytetemir-stack/canvas-buddy-bot) | Telegram study assistant for Canvas LMS: deadlines, grades and alerts, GPA, exam timetable, homework submission from Telegram and an AI tutor. Live at [@canvas_buddy_kz_bot](https://t.me/canvas_buddy_kz_bot) | Python, Canvas API, Claude, Docker |
+| 🎬 [**Multiki Autopilot**](https://github.com/ytetemir-stack/multiki-autopilot) | AI pipeline that makes one original vertical cartoon a day, from trend analysis and script to voice, animation and YouTube upload | Python, TTS, YouTube Data API |
+| 🎮 **Roblox Warzone** *(in progress)* | Warzone-style battle royale in Roblox | Luau, Roblox Studio, Rojo |
