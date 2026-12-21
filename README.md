@@ -5,6 +5,7 @@
 🌱 Currently learning operating system internals and Roblox game development
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?logo=c&logoColor=black)
 ![Telegram Bots](https://img.shields.io/badge/Telegram_Bots-26A5E4?logo=telegram&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
@@ -19,5 +20,6 @@
 | 🎓 [**Canvas Buddy**](https://github.com/ytetemir-stack/canvas-buddy-bot) | Telegram study assistant for Canvas LMS: deadlines, grades and alerts, GPA, exam timetable, homework submission from Telegram and an AI tutor. Live at [@canvas_buddy_kz_bot](https://t.me/canvas_buddy_kz_bot) | Python, Canvas API, Claude, Docker |
 | 🛃 [**Customs Declarant Bot**](https://github.com/ytetemir-stack/customs-declarant-bot-showcase) | AI assistant for customs brokers in Kazakhstan: translates Chinese shipping documents into Russian PDFs, picks and verifies EAEU HS codes, drafts declaration box 31, cross-checks document packages and calculates duties at the National Bank rate. Runs in production with prepaid billing in KZT. Live at [@declarantkz_bot](https://t.me/declarantkz_bot) | Python, Claude API (tool use), SQLite, WeasyPrint, Docker |
 | 💱 [**nbrk**](https://github.com/ytetemir-stack/nbrk) | Python library for the official exchange rates of the National Bank of Kazakhstan: rates for any date, conversion in `Decimal`, sync and async API, CLI, zero dependencies | Python, PyPI, GitHub Actions |
+| 🐚 [**cshell**](https://github.com/ytetemir-stack/c-shell) | Unix shell written from scratch in C on raw system calls: pipes, redirections, background jobs, job control (Ctrl+Z, `fg`, `bg`) and signal handling, with process groups and terminal control. Tested through a real pty and AddressSanitizer in CI | C11, POSIX (fork/exec/wait), Make, GitHub Actions |
 | 🎬 [**Multiki Autopilot**](https://github.com/ytetemir-stack/multiki-autopilot) | AI pipeline that makes one original vertical cartoon a day, from trend analysis and script to voice, animation and YouTube upload | Python, TTS, YouTube Data API |
 | 🎮 [**Roblox Warzone**](https://github.com/ytetemir-stack/roblox-warzone) *(in progress)* | Warzone-style battle royale in Roblox | Luau, Roblox Studio, Rojo |
